@@ -7,4 +7,5 @@ This is an in-depth explanation of my final project of the Master in Data Scienc
 ![](https://raw.githubusercontent.com/javiicc/Identifyin_Potential_Investment_Opportunities_In_The_Irish_Real_Estate_Market_Using_Machine_Learning/docuanddebugging/investment-opportunities/notebooks/imgs/dashboard.png)
 
 This project has been developed by [Javier Castaño Candela](https://www.linkedin.com/in/javier-casta%C3%B1o-candela-b89039208/).
+
 Final Project - Master in Data Science - [KSchool](https://kschool.com/).
