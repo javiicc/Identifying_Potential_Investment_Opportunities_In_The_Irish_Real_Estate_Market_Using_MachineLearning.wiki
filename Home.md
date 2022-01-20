@@ -1,6 +1,4 @@
-# Welcome to Identifyin Potential Investment Opportunities In The Irish Real Estate Market Using Machine Learning Wiki!
-
-
+# Welcome to Identifying Potential Investment Opportunities In The Irish Real Estate Market Using Machine Learning Wiki!
 
 This is an in-depth explanation of my final project of the Master in Data Science at KSchool.
 
