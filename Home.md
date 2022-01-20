@@ -4,7 +4,7 @@
 
 This is an in-depth explanation of my final project of the Master in Data Science at KSchool.
 
-![](https://raw.githubusercontent.com/javiicc/Identifyin_Potential_Investment_Opportunities_In_The_Irish_Real_Estate_Market_Using_Machine_Learning/main/investment-opportunities/notebooks/imgs/app_finallllllllllllllllll.png)
+![](https://github.com/javiicc/Identifyin_Potential_Investment_Opportunities_In_The_Irish_Real_Estate_Market_Using_Machine_Learning/blob/main/investment-opportunities/notebooks/imgs/ezgif.com-gif-maker.gif)
 
 This project has been developed by [Javier Castaño Candela](https://www.linkedin.com/in/javier-casta%C3%B1o-candela-b89039208/).
 
